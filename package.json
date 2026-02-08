@@ -9,11 +9,15 @@
   },
   "scripts": {
     "start": "node src/index.js",
-    "dev": "node --watch src/index.js"
+    "dev": "node --watch src/index.js",
+    "bot": "node src/bot.js",
+    "bot:dry": "DRY_RUN=true node src/bot.js"
   },
-  "keywords": ["mcp", "football", "live-scores", "soccer", "upset", "xg", "odds"],
+  "keywords": ["mcp", "football", "live-scores", "soccer", "upset", "xg", "odds", "twitter", "bot"],
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.12.1"
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "dotenv": "^16.4.7",
+    "twitter-api-v2": "^1.18.2"
   }
 }
